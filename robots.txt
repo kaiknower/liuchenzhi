@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Keep the handwritten signature out of Google Images, so the portrait represents the page.
+User-agent: Googlebot-Image
+Disallow: /assets/signature
+
+Sitemap: https://liuchenzhi.com/sitemap.xml
