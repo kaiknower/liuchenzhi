@@ -291,6 +291,13 @@ h3 a:hover { color: var(--burgundy); }
 .education-details { text-align: right; }
 .experience-entry { display: flex; align-items: center; gap: 1.25rem; padding-top: 1.5rem; }
 .experience-logo { width: 3.5rem; height: 4rem; object-fit: contain; flex: none; }
+.xpeng-logo {
+  height: 3.5rem;
+  padding: .25rem;
+  border-radius: .3rem;
+  background: white;
+  filter: grayscale(1) invert(1) contrast(1.15);
+}
 .experience-entry h3 { margin: 0 0 .25rem; }
 .experience-entry p { margin: 0; }
 .experience-entry a { text-decoration-color: #baa1a7; }

@@ -5,6 +5,14 @@ for (const link of document.querySelectorAll(".email-link")) {
   (link.querySelector("span") || link).textContent = address;
 }
 
+// Count both the starting month and the current month, like the completed roles.
+for (const duration of document.querySelectorAll(".ongoing-duration")) {
+  const [year, month] = duration.previousElementSibling.dateTime.split("-").map(Number);
+  const now = new Date();
+  const months = (now.getFullYear() - year) * 12 + (now.getMonth() + 1 - month) + 1;
+  if (months > 0) duration.textContent = ` · ${months} ${months === 1 ? "month" : "months"}`;
+}
+
 // Each publication keeps its BibTeX in a hidden <pre>. Add a button that copies it.
 const status = document.createElement("p");
 status.className = "sr-only";
